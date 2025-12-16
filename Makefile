@@ -71,3 +71,6 @@ metrics-docs: build-app
 devnet-allocs:
 	@echo "$(GREEN) Generating devnet allocs...$(COLOR_END)"
 	@./scripts/devnet-allocs.sh
+
+clean:
+	rm -rf ./bin
